@@ -15,3 +15,10 @@ Four original, on-topic replies to recent @makefunai posts. Each original post w
 ## Build / run
 No build step. With Node.js 22.18+:
 `node main.ts` (or read `main.ts`, which lists each reply, its original post, URL and timestamp).
+
+## Competition
+[Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261228-2000)
+
+![competition badge](https://make.fun/badge/boost-x-daily-20261228-2000.svg)
+![rank badge](https://make.fun/badge/boost-x-daily-20261228-2000/unchoo327/makefun-boost-x-20261229/rank.svg)
+![reward badge](https://make.fun/badge/boost-x-daily-20261228-2000/unchoo327/makefun-boost-x-20261229/reward.svg)
